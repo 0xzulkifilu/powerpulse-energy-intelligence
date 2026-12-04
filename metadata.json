@@ -1,0 +1,6 @@
+{
+  "name": "PowerPulse",
+  "description": "AI-powered energy intelligence platform for commercial facilities, universities, and multi-source power operations. Know where your power goes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
